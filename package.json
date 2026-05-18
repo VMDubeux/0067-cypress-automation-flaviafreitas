@@ -1,0 +1,15 @@
+{
+  "name": "cypress-flaviafreitas-umbrella",
+  "version": "1.0.0",
+  "description": "automacao",
+  "license": "ISC",
+  "author": "victordubeux",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm init"
+  },
+  "dependencies": {
+    "cypress": "^15.15.0"
+  }
+}
